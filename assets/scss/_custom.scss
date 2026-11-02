@@ -1,0 +1,47 @@
+.docs-content {
+  max-width: 1500px; /* or any width you prefer */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.container {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.toc-sticky {
+  position: sticky;
+  top: 6rem;          /* ajuste selon la hauteur de ta navbar */
+  max-height: calc(100vh - 8rem);
+  overflow: auto;
+  padding-left: 1rem;
+  border-left: 1px solid rgba(0,0,0,.1);
+}
+
+// /* Custom logo sizing */
+// .site-logo {
+//   height: 50px;
+//   width: auto;
+//   vertical-align: middle;
+// }
+
+.site-logo {
+  display: block;
+  height: 50px;
+  width: auto;
+  flex-shrink: 0;
+}
+
+.wide-frame {
+  width: 100vw;
+  margin-left: calc(50% - 40vw);
+}
+
+.wide-frame iframe {
+  width: 100%;
+  height: 1000px;
+  border: none;
+}
+
+
+

@@ -1,94 +1,55 @@
-# Bego
-> Système d'information
+# Doks
 
-## Communications
+Doks is a documentation theme for [Thulite](https://thulite.io/).
 
-- [Les "Figures à franges"](https://zoometh.github.io/bego/talks/2026-neoalps/pres), colloque NeoAlps, novembre 2026
+## Demo
 
-## Architecture actuelle
+- [doks.thulite.io](https://doks.thulite.io/)
 
+## Features
 
-```mermaid
-flowchart TD
-    subgraph server[server IRAMAT]
-        DBimg[(ubuntu/data/images/bego/)] ---> IIIFimg([API Image])
-        subgraph IRAMATiiif[IIIF]
-            IIIFimg ---> IIIFpres([API presentation])
-        end
-        IIIFimg ---> Python{{Python}}
-        subgraph Python
-            requests
-            folium
-        end
-        DB[(PostgreSQL)] -- roches (vue) --> GS{{GeoServer}}
-        GS -- roches (WFS) --> Python
-    end
-  subgraph out[web browser]
-    IIIFpres -- créer -->  outIIIF[viewer Mirador]
-    Python -- créer --> outHTML[carte dynamique HTML]
-  end
- 
+- Minimal, responsive layout for documentation
+- Easy-to-read typography for long-form content
+- Fully configurable search powered by FlexSearch
+- Dark mode and light mode toggle
+- Syntax highlighting for code blocks
+- Built-in blog pages
+- Internationalization (i18n) support
+- Versioning support for managing multiple documentation versions
 
-style server fill:#f4fa82
-style DBimg fill:#cccccc
-style DB fill:#cccccc
-style IIIFimg fill:#f6f7d5
-style IIIFpres fill:#f6f7d5
-style Python fill:#8794ff
-style GS fill:#8794ff
+## Prerequisites
 
-style outIIIF fill:#b0ffc3
-style outHTML fill:#b0ffc3
-style out fill:#42ff70
+- [Hugo](https://github.com/gohugoio/hugo/releases/latest) (latest extended or extended/deploy edition)
+- [Dart Sass](https://github.com/sass/dart-sass/releases/latest) (latest version)
+- [Node.js/npm](https://nodejs.org/en/download) (latest LTS version)
 
+## Installation
+
+The **recommended** way to install the latest version of Doks is by running the command below:
+
+```bash
+npm create thulite@latest -- --template doks
 ```
 
-## Architecture prévue
+Looking for help? Start with our [Installation](https://getdoks.org/docs/start-here/installation/) guide.
 
-```mermaid
-flowchart TB
+## Documentation
 
-    subgraph REF["Données de référence"]
-        direction LR
+Visit our [official documentation](https://getdoks.org/).
 
-        PG["PostGIS<br/>────────<br/>Coordonnées<br/>Géométries<br/>Attributs SIG"]
+## Support
 
-        OM["Omeka S<br/>────────<br/>Notices et médias<br/>IIIF et descriptions<br/>Relations"]
-    end
+Having trouble? Get help in the official [Doks Discussions](https://github.com/thuliteio/doks/discussions).
 
-    PG --> SOLR
-    OM --> SOLR
+## Links
 
-    SOLR["Apache Solr<br/>────────<br/>Index de découverte<br/>Recherche plein texte<br/>Champs et facettes<br/>Coordonnées"]
+- [License (MIT)](LICENSE)
+- [Code of Conduct](https://github.com/thuliteio/.github/blob/main/CODE_OF_CONDUCT.md)
+- [Project Funding](.github/FUNDING.md)
+- [Website](https://getdoks.org/)
 
-    SOLR --> API
+## Sponsoring
 
-    API["API de recherche<br/>Flask / FastAPI"]
+Help keep Thulite sustainable by supporting maintenance, documentation, and long-term development.
 
-    API --> GEO
-
-    subgraph GEO["Application Geoweb"]
-        direction TB
-
-        SEARCH["🔎 Recherche plein texte"]
-        FACETS["☑ Navigation à facettes"]
-        MAP["🗺 Carte Leaflet"]
-        RESULTS["Résultats"]
-
-        SEARCH --> RESULTS
-        FACETS --> RESULTS
-        RESULTS --> MAP
-    end
-
-    RESULTS -->|"Clic sur une roche"| ITEM
-
-    ITEM["Omeka S<br/>────────<br/>Notice complète<br/>Médias<br/>IIIF"]
-
-    classDef data fill:#e8f1f8,stroke:#456b8a,stroke-width:1px;
-    classDef search fill:#f5ead7,stroke:#96733e,stroke-width:1px;
-    classDef interface fill:#e8f3e8,stroke:#527852,stroke-width:1px;
-
-    class PG,OM data;
-    class SOLR,API search;
-    class SEARCH,FACETS,MAP,RESULTS,ITEM interface;
-```
+[Sponsor Thulite](https://github.com/sponsors/thuliteio) ❤️

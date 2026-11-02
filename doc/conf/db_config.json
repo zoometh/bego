@@ -1,0 +1,7 @@
+{
+  "host": "157.136.252.188",
+  "port": 5432,
+  "database": "bego",
+  "user": "postgres",
+  "password": "postgres"
+}

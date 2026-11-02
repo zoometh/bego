@@ -1,0 +1,6 @@
+{{ $src := .Get "src" | relURL }}
+<a href="{{ $src }}" class="lightbox">
+  <img src="{{ $src }}"
+       alt="{{ .Get "alt" }}"
+       {{ with .Get "width" }}width="{{ . }}"{{ end }}>
+</a>
