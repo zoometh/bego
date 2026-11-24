@@ -74,7 +74,7 @@ table.borderless img {
           title="ZIGIR4B"></iframe>
 </div>
 ```
-<div class="captiontext">Rocks with pecked engravings <https://iramat-apps.cnrs.fr/project/bego/bego_roches_map.html></div>
+<div class="captiontext">Rocks with pecked engravings <https://iramat-apps.cnrs.fr/project/bego/map/bego_roches_map.html></div>
 
 
 ## Pecked engravings

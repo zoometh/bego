@@ -1,4 +1,4 @@
-# run it as: .\deploy-gh-pages.ps1 "Deploy Doks site"
+# run it as: .\deploy-gh-pages.ps1 "Deploy Hugo website"
 
 param (
     [Parameter(Mandatory = $true)]
@@ -8,7 +8,7 @@ param (
 $ErrorActionPreference = "Stop"
 
 Write-Host "▶ Building Hugo site..."
-hugo -D --minify -d .\public --baseURL "https://iramat.github.io/bego/"
+hugo -D --minify -d .\public --baseURL "https://zoometh.github.io/bego/"
 
 Write-Host "▶ Entering public/ (gh-pages worktree)..."
 Push-Location .\public\

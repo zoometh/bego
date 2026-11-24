@@ -47,10 +47,16 @@
   weight = 40
 
 [[main]]
+  name = "Gravures"
+  url = "engravings/"
+# url = "/docs/1.0/prologue/introduction/"
+  weight = 50
+
+[[main]]
   name = "Contact"
   url = "contact/"
 # url = "/docs/1.0/prologue/introduction/"
-  weight = 50
+  weight = 60
 
 [[social]]
   name = "GitHub"
