@@ -4,6 +4,7 @@
 
 - [Page not found](https://zoometh.github.io/bego/404/): The page you're looking for doesn’t exist or has moved. Check the URL, use the navigation to browse sections, or return to the homepage.
 - [Carte](https://zoometh.github.io/bego/carto/): 
+- [Communications et bibliographie](https://zoometh.github.io/bego/talks/): 
 - [Contact](https://zoometh.github.io/bego/contact/): 
 - [Gravures](https://zoometh.github.io/bego/engravings/): 
 - [Roches](https://zoometh.github.io/bego/rocks/): 
@@ -11,6 +12,11 @@
 - [Présentation](https://zoometh.github.io/bego/docs/): 
 
 ## Carte
+
+
+
+
+## Communications et bibliographie
 
 
 
