@@ -4,3 +4,8 @@
 .Ruserdata
 .httr-oauth
 doc/
+static/
+resources/
+public/
+node_modules/
+talks/
