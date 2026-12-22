@@ -53,6 +53,12 @@
   weight = 50
 
 [[main]]
+  name = "Communications et bibliographie"
+  url = "talks/"
+# url = "/docs/1.0/prologue/introduction/"
+  weight = 55
+
+[[main]]
   name = "Contact"
   url = "contact/"
 # url = "/docs/1.0/prologue/introduction/"

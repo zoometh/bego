@@ -21,23 +21,4 @@ params:
 
 ## Présentation du site et des gravures
 
-Lorem ipsum ...
-
-## Communications
-
-Séries de communications dans les conférences
-
-### _The Fringed Figures_
-
-Présentation sur les **figures à franges** au collogue NeoAlps[^1]
-
-<div class="wide-frame">
-  <iframe
-    src="https://zoometh.github.io/bego/talks/2026-neoalps/pres/#/title-slide"
-    width="100%"
-    height="1000"
-    style="border:none;">
-  </iframe>
-</div>
-
-[^1]: lien: <https://zoometh.github.io/bego/talks/2026-neoalps/pres/#/title-slide>
+Dans la Haute-Roya (Alpes-Maritimes, France), le mont Bego est un sous-ensemble de l'art rupestre alpin qui prend son nom du mont Bego. Le site  bénéficie d'un long historique de recherche. C'est l'une des plus importantes concentrations de gravures et de roches gravées d'Europe. Ces gravures ont été attribuées à différentes périodes à l'appui d'indices archéologiques, de marqueurs d'anthropisation, de chronologie (relative et absolue), etc.
