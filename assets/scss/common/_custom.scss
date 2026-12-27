@@ -29,3 +29,10 @@
   max-width: 95%;
   max-height: 95%;
 }
+
+.toc-sticky {
+  position: sticky;
+  top: 5rem;
+  max-height: calc(100vh - 6rem);
+  overflow-y: auto;
+}

@@ -1,0 +1,94 @@
+
+{{ define "main" }}
+
+<main class="container">
+
+  <div class="docs-noleftbar-grid">
+
+    <!-- Main content -->
+    <div class="docs-main-content">
+
+      <h1>{{ .Title }}</h1>
+
+      {{ with (or .Params.description .Description) }}
+        <p class="lead">{{ . }}</p>
+      {{ end }}
+
+      {{ with .Content }}
+        <div class="mt-3">
+          {{ . }}
+        </div>
+      {{ end }}
+
+      {{ if .Pages }}
+        <hr>
+        <ul>
+          {{ range .Pages.ByWeight.Reverse }}
+            <li>
+              <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+              {{ with .Date }}
+                — <small>{{ .Format "2006-01-02" }}</small>
+              {{ end }}
+            </li>
+          {{ end }}
+        </ul>
+      {{ end }}
+
+    </div>
+
+    <!-- Right Table of Contents -->
+    <aside class="docs-right-toc">
+
+      {{ if partial "private/has-headings.html" . }}
+
+        <h3 class="h5 mb-3">
+          {{ i18n "on_this_page" }}
+        </h3>
+
+        {{ if eq site.Params.doks.scrollSpy true }}
+          {{ .TableOfContents | replaceRE "<nav id=\"TableOfContents\">" "<nav id=\"toc\">" | safeHTML }}
+        {{ else }}
+          {{ .TableOfContents }}
+        {{ end }}
+
+      {{ end }}
+
+    </aside>
+
+  </div>
+
+</main>
+
+<style>
+  .docs-noleftbar-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 240px;
+    gap: 2rem;
+    width: 100%;
+    align-items: start;
+  }
+
+  .docs-main-content {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .docs-right-toc {
+    position: sticky;
+    top: 5rem;
+    max-height: calc(100vh - 6rem);
+    overflow-y: auto;
+  }
+
+  @media (max-width: 991.98px) {
+    .docs-noleftbar-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .docs-right-toc {
+      display: none;
+    }
+  }
+</style>
+
+{{ end }}

@@ -1,5 +1,5 @@
 ---
-title: "Carte"
+title: "Carte du site"
 description: ""
 summary: ""
 layout: "docs"
@@ -13,8 +13,6 @@ seo:
   noindex: false # false (default) or true
 ---
 
-
-## Carte du site
 
 <div class="wide-frame">
   <iframe

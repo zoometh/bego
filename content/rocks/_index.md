@@ -2,7 +2,7 @@
 title: "Roches"
 description: ""
 summary: ""
-layout: "docs"
+layout: docs-noleftbar-toc
 date: 2026-01-22T18:40:36+01:00
 lastmod: 2026-01-22T18:40:36+01:00
 draft: false
@@ -15,7 +15,7 @@ seo:
 
 Sélection de roches particulières
 
-### Stèle du Chef de Tribu
+## Stèle du Chef de Tribu
 > ZVII.GII.R 8
 
 <div class="wide-frame">
